@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sarvar Writer"
+  short_description: "Write natural Telegram posts in Uzbek and English"
+  default_prompt: "Use $sarvar-writer to turn my notes into a short Telegram post in my own voice."
